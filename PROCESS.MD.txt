@@ -1,0 +1,11 @@
+What I Built
+I built a simple MCP server using Node.js that works with Claude Code. The server adds one tool called `save_snippet`. This tool takes a name, a programming language, and some code, then saves the code as a file on my computer. This makes it easy to store code examples and reuse them later.
+
+How Claude Code Helped
+Claude Code helped me by generating the basic server setup and showing me how to register a tool using the MCP SDK. One prompt that worked well was asking Claude to create a simple MCP server with one tool that saves code snippets locally. Claude also helped explain errors when something did not work.
+
+What Broke
+When I first tested the tool, I got an error saying that something was undefined. The server was trying to use `.replace()` on a value that was missing. I fixed this by making sure the tool always had default values and added simple checks to prevent the error.
+
+What I Learned
+I learned that MCP servers run as separate programs that Claude Code connects to. Claude can discover tools from the server and send data to them. I also learned that small bugs, like missing inputs, can break a tool if they are not handled properly.

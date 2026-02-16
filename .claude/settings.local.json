@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__my-first-mcp__save_snippet",
+      "Bash(npm install:*)"
+    ]
+  }
+}
